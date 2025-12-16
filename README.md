@@ -46,3 +46,17 @@ Choose one of two paths for this week’s regression assignment. If you’re new
 - Notebook runs cleanly from top to bottom.
 - Metrics and plots are labeled and readable.
 - Reflection is complete.
+
+
+## Feedback 
+
+This is a solid exploratory regression exercise. The notebook shows a clear question, sensible variable choices, and a reasonable modeling workflow. For a relatively low-stakes assignment, this is more careful and structured than required.
+
+You do a nice job clearly stating what you’re trying to learn from the regression and tying the coefficients back to an intuitive concept (e.g., beta as market sensitivity). Your interpretation of the volatility measures is directionally correct and appropriately cautious, which is wise. 
+
+The modeling choices are well motivated. The predictors make sense conceptually, standardizing the variables is appropriate, and adding sector indicators shows you’re thinking about omitted-variable bias. Dropping rows with missing values is fine for this assignment.
+
+The code is clean, readable, and logically organized. Variable naming is clear and the modeling steps are easy to follow. One minor nit is that `predictors` gets redefined later in the notebook; this isn’t wrong, but a short comment explaining why would help a future reader (namely, you).
+
+Your discussion of the results, especially which effects remain after controlling for volatility, is thoughtful and appropriately tentative. You also do a good job acknowledging the limits of the analysis, which is exactly the right tone for exploratory work. Overall, this meets the goals of the assignment very well.
+
